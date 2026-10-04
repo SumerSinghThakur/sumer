@@ -1,0 +1,19 @@
+Example run
+
+INITIAL FACTS
+✓ cough
+✓ fever
+✓ sore_throat
+
+INFERENCE STEPS
+1. Rule fired:
+   fever AND cough → possible_flu
+2. Rule fired:
+   possible_flu AND sore_throat → flu
+3. Rule fired:
+   flu → recommend_rest
+
+FINAL CONCLUSIONS
+→ possible_flu
+→ flu
+→ recommend_rest
